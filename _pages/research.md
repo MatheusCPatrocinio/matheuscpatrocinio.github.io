@@ -26,8 +26,8 @@ I explore how forecasters learn from each other, estimating how much they shift 
 
 
 
-**The Effects of Anti-Corruption Shocks: Evidence from Lava Jato Operation**<br>
-*with [Miguel Bandeira][miguel_bandeira]*
+**The Macroeconomic Effects of Corruption: Evidence from Car Wash Operation**<br>
+*with [Miguel Bandeira][miguel_bandeira]* and Lucas Lage
 
 
 [miguel_bandeira]: https://sites.google.com/view/miguelbandeira/home?authuser=0
