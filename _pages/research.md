@@ -10,7 +10,7 @@ author_profile: true
 
 **Salient Forecasters Leading Expectations** [[Draft]][wp_salient] <br/> 
 <span style="color: gray; font-size: 0.85em;">
-I explore how forecasters learn from each other, estimating how much they shift their own inflation expectations toward a prominent institution's forecast when the media covers it.
+When the press reports a salient institution's forecast, other professional forecasters gradually learn from it, and this learning moves the economy: prices rise, the central bank tightens, and activity contracts.
 </span>
 <br>
 
