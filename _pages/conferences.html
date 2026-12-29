@@ -6,7 +6,7 @@ author_profile: true
 ---
 
 {% include base_path %}
-<link rel="stylesheet" href="{{ base_path }}/assets/css/conferences.css">
+<link rel="stylesheet" href="{{ base_path }}/assets/css/conferences.css?v={{ site.time | date: '%s' }}">
 
 <div class="confcal">
   <p class="standfirst">{{ site.data.conferences.meta.standfirst }}</p>
@@ -38,4 +38,4 @@ author_profile: true
 </div>
 
 <script type="application/json" id="confcal-data">{{ site.data.conferences | jsonify }}</script>
-<script src="{{ base_path }}/assets/js/conferences.js"></script>
+<script src="{{ base_path }}/assets/js/conferences.js?v={{ site.time | date: '%s' }}"></script>
