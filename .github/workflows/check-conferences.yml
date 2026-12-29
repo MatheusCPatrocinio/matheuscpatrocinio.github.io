@@ -1,0 +1,64 @@
+name: Check conference calendar
+
+on:
+  schedule:
+    # 09:00 UTC on the 1st and the 16th — roughly every 15 days.
+    - cron: "0 9 1,16 * *"
+  workflow_dispatch:        # lets you run it by hand from the Actions tab
+  push:
+    paths:
+      - "_data/conferences.json"
+      - "scripts/check-conferences.mjs"
+
+permissions:
+  contents: write           # to commit the updated page fingerprints
+  issues: write             # to open the review issue
+
+concurrency:
+  group: check-conferences
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Check data and source pages
+        id: check
+        env:
+          REPORT_FILE: report.md
+        run: node scripts/check-conferences.mjs
+
+      - name: Open a review issue
+        if: steps.check.outputs.actionable == 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create \
+            --title "Calendar review — $(date -u +'%d %b %Y')" \
+            --body-file report.md \
+            --label "calendar" \
+          || gh issue create \
+            --title "Calendar review — $(date -u +'%d %b %Y')" \
+            --body-file report.md
+
+      - name: Save page fingerprints
+        run: |
+          if [ -n "$(git status --porcelain scripts/conferences-link-state.json)" ]; then
+            git config user.name  "github-actions[bot]"
+            git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+            git add scripts/conferences-link-state.json
+            git commit -m "chore: refresh source-page fingerprints"
+            git push
+          else
+            echo "No fingerprint changes."
+          fi
+
+      - name: Job summary
+        if: always()
+        run: cat report.md >> "$GITHUB_STEP_SUMMARY"

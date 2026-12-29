@@ -1,0 +1,41 @@
+---
+layout: archive
+title: "Macro Conference Calendar"
+permalink: /conferences/
+author_profile: true
+---
+
+{% include base_path %}
+<link rel="stylesheet" href="{{ base_path }}/assets/css/conferences.css">
+
+<div class="confcal">
+  <p class="eyebrow" id="eyebrow"></p>
+  <p class="standfirst">{{ site.data.conferences.meta.standfirst }}</p>
+  <div class="stats" id="stats"></div>
+
+  <div class="controls" id="controls" hidden>
+    <div class="cgroup" id="f-region"><span class="clabel">Region</span></div>
+    <div class="cgroup" id="f-fit"><span class="clabel">Focus</span></div>
+  </div>
+
+  <div id="bands"><noscript>This calendar needs JavaScript to show the deadlines.</noscript></div>
+
+  <section class="key" id="key" hidden>
+    <h2>Reading the list</h2>
+    <dl>
+      <dt><span class="pill p-core">Expectations</span></dt>
+      <dd>Expectations is a named focus: a dedicated session, an explicit topic in the call, or the whole conference.</dd>
+      <dt><span class="tag">Macro</span></dt>
+      <dd>A macroeconomics or econometrics field meeting.</dd>
+      <dt><span class="tag">General</span></dt>
+      <dd>An all-fields meeting with macro sessions.</dd>
+      <dt><span class="top-mark">Top tier</span></dt>
+      <dd>Among the most selective or most visible venues on this list.</dd>
+    </dl>
+  </section>
+
+  <p class="foot" id="foot"></p>
+</div>
+
+<script type="application/json" id="confcal-data">{{ site.data.conferences | jsonify }}</script>
+<script src="{{ base_path }}/assets/js/conferences.js"></script>

@@ -1,0 +1,336 @@
+{
+  "meta": {
+    "title": "Macro Submission Calendar",
+    "eyebrow": "Macroeconomics & expectations",
+    "standfirst": "A running calendar of conferences in macroeconomics, monetary economics and expectations research. Dates marked <b>estimated</b> are read off the previous edition's timetable, because the call is not out yet.",
+    "verified": "2026-12-21",
+    "footer": "Deadlines move and calls get extended. Confirm on the organiser's page before relying on a date here."
+  },
+
+  "bands": [
+    { "status": "open",   "heading": "Open now",             "note": "The call is published and the deadline has not passed." },
+    { "status": "est",    "heading": "Watch for the call",   "note": "Recurring venues whose call is not out yet. Dates are read off the previous edition, in the order they are expected." },
+    { "status": "missed", "heading": "Closed for this cycle","note": "The window has passed. Listed so next year's timing stays visible, and because some are still worth attending without a paper." }
+  ],
+
+  "entries": [
+    {
+      "name": "CMT Conference on Expectations and Behavior",
+      "shortName": "CMT Berkeley",
+      "subtitle": "2nd edition · California–Michigan–Texas",
+      "region": "US", "fit": "core",
+      "place": "UC Berkeley, CA", "dates": "Apr 23, 2027",
+      "status": "open", "deadline": "2026-12-31",
+      "note": "Organised by Rüdiger Bachmann (Michigan), Olivier Coibion (UT Austin) and Yuriy Gorodnichenko (Berkeley), hosted by Berkeley with Michigan and the Empirical Macroeconomics Policy Center of Texas. Keynote by Nick Bloom (Stanford). Decisions 15 Jan 2027.",
+      "url": "https://x.com/BachmannRudi/status/2112210464822247665"
+    },
+    {
+      "name": "CEPR European Summer Symposium in International Macroeconomics",
+      "shortName": "ESSIM",
+      "subtitle": "ESSIM, 34th",
+      "region": "Europe", "fit": "macro",
+      "place": "Europe, host via CEPR", "dates": "May 26–28, 2027",
+      "status": "open", "deadline": "2027-01-10",
+      "note": "Replies due 10 Jan 2027 at 18:00 GMT, stating whether you want to present or to discuss. Run through the CEPR network rather than as a fully open call, so check eligibility first. International macro and monetary policy are squarely in scope.",
+      "url": "https://cepr.org/events/34th-cepr-european-summer-symposium-international-macroeconomics-essim"
+    },
+    {
+      "name": "Royal Economic Society",
+      "shortName": "RES Reading",
+      "subtitle": "Annual Conference",
+      "region": "Europe", "fit": "general", "topTier": true,
+      "place": "University of Reading, UK", "dates": "Jun 28–30, 2027",
+      "status": "open", "deadline": "2027-01-18",
+      "note": "Submissions opened 26 October and close 18 Jan 2027 at 23:55 GMT. Speed and Poster sessions stay open until 5 Apr, and Special Session proposals share the 18 Jan deadline. Around 600 participants.",
+      "url": "https://res.org.uk/event-listing/res-2026-annual-conference/submissions/"
+    },
+    {
+      "name": "Econometric Society",
+      "shortName": "NASM Baltimore",
+      "subtitle": "North American Summer Meeting",
+      "region": "US", "fit": "macro", "topTier": true,
+      "place": "Johns Hopkins University, Baltimore, MD", "dates": "Jun 10–13, 2027",
+      "status": "open", "deadline": "2027-02-01",
+      "note": "Submissions opened 1 December 2026 and close 1 February 2027. Full paper required. At least one author of each paper must be an Econometric Society member, and each person may present only one paper.",
+      "url": "https://www.econometricsociety.org/regional-activities/schedule/2027/06/10/2027-North-American-Summer-Meeting-Baltimore-MD"
+    },
+    {
+      "name": "Society for Economic Dynamics",
+      "shortName": "SED Lisbon",
+      "subtitle": "SED Annual Meeting",
+      "region": "Europe", "fit": "macro", "topTier": true,
+      "place": "Católica-Lisbon SBE, Lisbon, Portugal", "dates": "Jul 1–3, 2027",
+      "status": "open", "deadline": "2027-02-15",
+      "note": "The strongest macro meeting that takes open submissions. Programme chairs Ezra Oberfield (Cornell) and Nitya Pandalai-Nayar (UT Austin); local organisers Jesus Bueren and Pedro Teles. Decisions normally land a month after the deadline.",
+      "url": "https://economicdynamics.org/"
+    },
+    {
+      "name": "IAAE Annual Conference",
+      "shortName": "IAAE Lille",
+      "subtitle": "International Association for Applied Econometrics",
+      "region": "Europe", "fit": "macro",
+      "place": "IAE Lille University School of Management, France", "dates": "Jun 20–22, 2027",
+      "status": "open", "deadline": "2027-02-18",
+      "note": "The association behind the <span class='dl'>Journal of Applied Econometrics</span>. Full papers only — abstracts and synopses are rejected outright. Deadline 23:59 ET. IAAE Lecture by John Y. Campbell (Harvard), JAE Lecture by Mikkel Plagborg-Møller. A 500 USD prize goes to the best paper presented by a graduate student.",
+      "url": "https://www.appliedeconometrics.org/call-for-papers-2027"
+    },
+    {
+      "name": "EEA-ESEM Congress",
+      "shortName": "EEA-ESEM Prague",
+      "subtitle": "European Economic Association &amp; Econometric Society",
+      "region": "Europe", "fit": "general", "topTier": true,
+      "place": "Prague University of Economics and Business", "dates": "Aug 23–27, 2027",
+      "status": "open", "deadline": "2027-02-23",
+      "note": "Europe's counterpart to the ASSA meetings. Deadline 23:59:59 PT; full papers only. <span class='dl'>EEA</span> takes applied work, <span class='dl'>ESEM</span> theory and econometrics. For EEA 2027 papers must be submitted individually — full session proposals are not accepted. Programme chairs Blaise Melly (Bern) and Chryssi Giannitsarou (Cambridge), whose own work is on learning and expectations. Presenting authors must register by 15 May 2027.",
+      "url": "https://www.eea-esem-congresses.org/submit-paper-2027"
+    },
+    {
+      "name": "Subjective Expectations and Reality",
+      "shortName": "EEC–CEPR Berlin",
+      "subtitle": "EEC–CEPR, first annual conference",
+      "region": "Europe", "fit": "core",
+      "place": "ESMT Berlin, Germany", "dates": "Jun 17–18, 2027",
+      "status": "open", "deadline": "2027-02-28",
+      "note": "New, and built on how households, firms and investors form beliefs and what those beliefs do to inflation and policy transmission. Launched by Michael Weber and Esteban Verdugo for the European Expectations Center with CEPR; invited speakers include Olivier Coibion and Francesco D'Acunto. The Center funds travel and local accommodation for academic speakers and discussants. Deadline 18:00 GMT, in person only, completed papers preferred but extended abstracts accepted.",
+      "url": "https://esmt.berlin/faculty-research/european-expectations-center-eec/eec-cepr-conference-2027"
+    },
+
+    {
+      "name": "Canadian Economics Association",
+      "subtitle": "Annual Conference",
+      "region": "Canada", "fit": "general",
+      "shortName": "CEA",
+      "place": "Wilfrid Laurier University, Waterloo, ON", "dates": "May 27–29, 2027",
+      "status": "open", "deadline": "2027-02-12",
+      "note": "The macro and monetary sessions are organised and refereed by the Canadian Macroeconomics Study Group. Abstract submission, with an additional online day on 21 May.",
+      "url": "https://www.economics.ca/submissions-2027"
+    },
+    {
+      "name": "Theories and Methods in Macroeconomics",
+      "subtitle": "T2M, 30th Conference",
+      "region": "Africa", "fit": "core",
+      "place": "UM6P, Rabat, Morocco", "dates": "Jun 7–9, 2027",
+      "status": "est", "expected": "2027-02-15", "expectedLabel": "~Feb",
+      "note": "The 2026 edition ran a dedicated <span class='dl'>Expectations in Macro</span> invited session organised by Ryan Chahrour; the 2025 programme carried two expectations sessions plus behavioural macro. Explicitly aimed at young researchers, with a graduate lightning round. Deadline has been 15 February for several years.",
+      "url": "https://www.t2m.network/"
+    },
+    {
+      "name": "Great Expectations",
+      "subtitle": "LSE &amp; Nuffield Centre for Applied Macro Policy",
+      "region": "Europe", "fit": "core",
+      "place": "London School of Economics, UK", "dates": "Jun 3, 2027",
+      "status": "est", "expected": "2027-02-15", "expectedLabel": "~Feb",
+      "note": "A one-day conference on macroeconomic expectations, jointly run by LSE and Oxford's NuCamp. Submissions are being invited but no deadline has been published yet; a June conference implies a late-winter close.",
+      "url": "https://www.economics.ox.ac.uk/events"
+    },
+    {
+      "name": "Midwest Macroeconomics Meetings",
+      "subtitle": "Spring 2027",
+      "region": "US", "fit": "macro",
+      "place": "Host TBA", "dates": "May 2027",
+      "status": "est", "expected": "2027-02-15", "expectedLabel": "~Feb",
+      "note": "Meets twice a year; acceptance runs near 50% and the spring meeting is the larger of the two. Recent programmes have included a standing session on monetary policy transmission and expectations. The link goes to the Fall 2026 meeting until the spring host is announced.",
+      "url": "https://www.depts.ttu.edu/economics/news-announcements/midwest-macroeconomics-meetings-2026.php"
+    },
+    {
+      "name": "Banco Central do Brasil",
+      "subtitle": "Annual Conference",
+      "region": "Brazil", "fit": "macro",
+      "place": "BCB headquarters, Brasília", "dates": "May 2027",
+      "status": "est", "expected": "2027-02-26", "expectedLabel": "~Feb",
+      "note": "The 2026 call went up on 19 December 2025 with a 27 February deadline; the 2025 call closed 31 January. Over three hundred papers were submitted in 2026. Macroeconomics, international economics and finance, with academics alongside central-bank and multilateral staff; submission through Conference Maker. The Focus survey makes it a natural audience for expectations work.",
+      "url": "https://www.bcb.gov.br/en/about/events"
+    },
+    {
+      "name": "CEBRA Annual Meeting",
+      "subtitle": "Central Bank Research Association",
+      "region": "Europe", "fit": "macro",
+      "place": "Host TBA — 2026 was Copenhagen", "dates": "Summer 2027",
+      "status": "est", "expected": "2027-03-02", "expectedLabel": "~Mar",
+      "note": "Dozens of parallel sessions run by central-bank research groups, including monetary policy and international macro. The 2026 deadline was 2 March.",
+      "url": "https://cebra.org/events/annual-meeting/"
+    },
+    {
+      "name": "Expectations in Dynamic Macroeconomic Models",
+      "subtitle": "BSE Summer Forum workshop",
+      "region": "Europe", "fit": "core",
+      "place": "Host TBA — 2026 was Barcelona", "dates": "Jun 2027",
+      "status": "est", "expected": "2027-03-10", "expectedLabel": "~Mar",
+      "note": "Running since 2011 and built entirely around expectations modelling. Organised by George Evans, Albert Marcet, Bruce McGough, Bruce Preston and Luis Rojas; the 2026 keynote was Michael Weber. Past calls have closed at the end of February for a mid-June workshop. Junior economists are explicitly encouraged and have been eligible for travel funding.",
+      "url": "https://www.macroexpectations.com/"
+    },
+    {
+      "name": "NBER Summer Institute",
+      "subtitle": "Monetary Economics · Impulse and Propagation",
+      "region": "US", "fit": "macro", "topTier": true,
+      "place": "Cambridge, MA", "dates": "Jul 12–30, 2027",
+      "status": "est", "expected": "2027-03-20", "expectedLabel": "~Mar",
+      "note": "Papers are solicited through the annual call, usually closing around 20 March; attendance otherwise is by invitation. Monetary Economics is organised by Emi Nakamura and Jón Steinsson. A paper may go to at most two workshops. NBER does not cover travel.",
+      "url": "https://www.nber.org/summer-institute"
+    },
+    {
+      "name": "Conference on Macroeconomic Policy",
+      "subtitle": "Study Center Gerzensee",
+      "region": "Europe", "fit": "macro", "topTier": true,
+      "place": "Gerzensee, Switzerland", "dates": "Autumn 2027",
+      "status": "est", "expected": "2027-03-31", "expectedLabel": "~Mar",
+      "note": "Small and high-prestige. Organisers cover travel and accommodation for every author of a selected paper, and selected papers go to an expedited special issue of the <span class='dl'>Journal of Monetary Economics</span>. A separate poster call for early-career researchers follows in June.",
+      "url": "https://www.szgerzensee.ch/"
+    },
+    {
+      "name": "AEA / ASSA Annual Meeting",
+      "subtitle": "2028 programme",
+      "region": "US", "fit": "general", "topTier": true,
+      "place": "United States, city TBA", "dates": "Jan 2028",
+      "status": "est", "expected": "2027-04-01", "expectedLabel": "~Apr",
+      "note": "Individual papers close about 1 April, complete sessions about 15 April; the portal opens 1 March. Roughly 40% of submitted complete sessions made the 2026 programme against 20% of individual papers, so joining a session through EconHarmony beats submitting alone.",
+      "url": "https://www.aeaweb.org/conference/submissions"
+    },
+    {
+      "name": "Southern Economic Association",
+      "subtitle": "97th Annual Meeting",
+      "region": "US", "fit": "general",
+      "place": "Nashville, TN", "dates": "Nov 19–22, 2027",
+      "status": "est", "expected": "2027-04-01", "expectedLabel": "~Apr",
+      "note": "The largest of the US regionals, with a dedicated graduate-student session track. Submissions normally close around 1 April of the same year.",
+      "url": "https://southerneconomic.org/conference/"
+    },
+    {
+      "name": "Econometric Society",
+      "subtitle": "North American Winter Meeting (with ASSA)",
+      "region": "US", "fit": "macro", "topTier": true,
+      "place": "United States, with the 2028 ASSA meetings", "dates": "Jan 2028",
+      "status": "est", "expected": "2027-04-26", "expectedLabel": "~Apr",
+      "note": "The 2027 window ran 9 March to 26 April 2026; expect the same shape. One paper per person, submitted to exactly one area, and at least one co-author must be a Society member.",
+      "url": "https://www.econometricsociety.org/"
+    },
+    {
+      "name": "Inflation: Drivers and Dynamics",
+      "subtitle": "Cleveland Fed &amp; European Central Bank",
+      "region": "Europe", "fit": "core", "topTier": true,
+      "place": "Alternates Cleveland / Frankfurt — 2027 likely Frankfurt", "dates": "Sep 2027",
+      "status": "est", "expected": "2027-05-15", "expectedLabel": "~May",
+      "note": "<span class='dl'>Inflation expectations</span> is a listed topic in the call, and recent programmes have carried several expectations papers, including work on how expectations de-anchor. Presenters must attend in person; all papers are posted publicly afterwards. The 2026 deadline was 15 May.",
+      "url": "https://www.clevelandfed.org/events/inflation-drivers-and-dynamics"
+    },
+    {
+      "name": "Expectations Surveys Conference",
+      "subtitle": "Bank of Canada · ECB · New York Fed · Banxico",
+      "region": "LatAm", "fit": "core",
+      "place": "Host rotates — 2026 was Mexico City", "dates": "Late 2027",
+      "status": "est", "expected": "2027-05-20", "expectedLabel": "~May",
+      "note": "Built on survey expectations of households, firms, forecasters and market participants. The call names expectation-formation theories, the role of expectations in behaviour, and applications of survey data in dynamic models. Best suited to work that uses survey data directly.",
+      "url": "https://www.bankofcanada.ca/research/conferences-workshops/"
+    },
+    {
+      "name": "Money, Macro and Finance Society",
+      "subtitle": "58th Annual Conference",
+      "region": "Europe", "fit": "macro",
+      "place": "UK host, TBA", "dates": "Sep 2027",
+      "status": "est", "expected": "2027-05-29", "expectedLabel": "~May",
+      "note": "Any area of monetary, macro or financial economics; well-advanced drafts are accepted, not just finished papers. The MMF also runs a separate June PhD conference for students going on the job market.",
+      "url": "https://www.mmf.ac.uk/"
+    },
+    {
+      "name": "Sociedad de Economía de Chile",
+      "subtitle": "Encuentro Anual SECHI",
+      "region": "Chile", "fit": "general",
+      "place": "Chilean host — 2026 was Talca", "dates": "Aug 2027",
+      "status": "est", "expected": "2027-05-29", "expectedLabel": "~May",
+      "note": "Contributed, organised and poster sessions, plus an <span class='dl'>Encuentro Doctoral</span> that funds selected PhD students to attend. Central Bank of Chile researchers take part. Submission opens around 1 April through Conference Maker.",
+      "url": "https://www.sechi.cl/"
+    },
+    {
+      "name": "LACEA-LAMES",
+      "subtitle": "Annual Meeting",
+      "region": "LatAm", "fit": "general",
+      "place": "Latin American host, TBA", "dates": "Nov 2027",
+      "status": "est", "expected": "2027-05-31", "expectedLabel": "~Apr–May",
+      "note": "The regional flagship, drawing over 950 submissions in 2026. Full papers in English only. Submit to LACEA as a LACEA member, or to LAMES as an Econometric Society member.",
+      "url": "https://lacea.org/"
+    },
+    {
+      "name": "Sociedade Brasileira de Econometria",
+      "subtitle": "49º Encontro Brasileiro de Econometria",
+      "region": "Brazil", "fit": "macro",
+      "place": "Brazilian host, TBA", "dates": "Dec 2027",
+      "status": "est", "expected": "2027-07-22", "expectedLabel": "~Jun–Jul",
+      "note": "Submit under <span class='dl'>Macroeconomics</span>. English or Portuguese, full papers only, one paper per presenting author, and a paid membership for the year is required. Papers can be flagged for the Brazilian Review of Econometrics at submission. The 2026 window was 15 June to 22 July.",
+      "url": "https://www.sbe.org.br/en/"
+    },
+    {
+      "name": "ANPEC",
+      "subtitle": "55º Encontro Nacional de Economia",
+      "region": "Brazil", "fit": "general",
+      "place": "Brazilian host, TBA", "dates": "Dec 2027",
+      "status": "est", "expected": "2027-08-02", "expectedLabel": "~Jun–Aug",
+      "note": "Brazil's main national meeting. The 2026 window ran 3 June to 2 August. A paper submitted here cannot also go to the Brazilian Econometric Society meeting — the two are held jointly, so it is one or the other.",
+      "url": "https://en.anpec.org.br/"
+    },
+    {
+      "name": "Canadian Macroeconomics Study Group",
+      "subtitle": "41st Annual Meeting",
+      "region": "Canada", "fit": "macro",
+      "place": "Canadian host, TBA", "dates": "Nov 2027",
+      "status": "est", "expected": "2027-08-15", "expectedLabel": "~Aug",
+      "note": "Canada's dedicated macro meeting, held each late autumn and built around giving younger researchers a platform. The same group runs the macro sessions at the CEA conference, so a February CEA submission is the other way in.",
+      "url": "https://www.canadianmacro.ca/"
+    },
+    {
+      "name": "Econometric Society",
+      "subtitle": "European Winter Meeting",
+      "region": "Europe", "fit": "macro", "topTier": true,
+      "place": "European host, TBA", "dates": "Dec 2027",
+      "status": "est", "expected": "2027-09-04", "expectedLabel": "~Sep",
+      "note": "Small and selective, and traditionally friendly to job-market candidates. The 2026 deadline was in early September.",
+      "url": "https://www.econometricsociety.org/"
+    },
+    {
+      "name": "Society for Nonlinear Dynamics &amp; Econometrics",
+      "subtitle": "Annual Symposium",
+      "region": "Europe", "fit": "macro",
+      "place": "Rotating host", "dates": "Spring 2028",
+      "status": "est", "expected": "2027-10-31", "expectedLabel": "~Oct",
+      "note": "Submit under Empirical Macro, Macro Theory, Forecasting or Time Series. Deadlines have fallen on 31 October of the preceding year. A good venue for learning models and expectation-formation dynamics.",
+      "url": "https://sndeecon.org/snde-events/"
+    },
+
+    {
+      "name": "Midwest Economics Association",
+      "subtitle": "91st Annual Meetings",
+      "region": "US", "fit": "general",
+      "place": "Indianapolis, IN", "dates": "Apr 2–4, 2027",
+      "status": "missed", "deadline": "2026-10-15",
+      "note": "Abstracts closed 15 October. Registration for the April meeting opens in January, so attendance is still possible. The next abstract deadline falls around October 2027 for the 2028 meeting.",
+      "url": "https://mea.sites.grinnell.edu/"
+    },
+    {
+      "name": "Eastern Economic Association",
+      "subtitle": "53rd Annual Meetings",
+      "region": "US", "fit": "general",
+      "place": "Sheraton Times Square, New York, NY", "dates": "Feb 11–14, 2027",
+      "status": "missed", "deadline": "2026-12-01",
+      "note": "Both the early (1 Nov) and regular (1 Dec) deadlines have passed. The next cycle opens around September 2027.",
+      "url": "https://www.ramapo.edu/eea/"
+    },
+    {
+      "name": "Southwestern Social Science Association",
+      "shortName": "SSSA San Antonio",
+      "subtitle": "Annual Meeting",
+      "region": "US", "fit": "general",
+      "place": "The Gunter Hotel, San Antonio, TX", "dates": "Apr 8–10, 2027",
+      "status": "open", "deadline": "2027-01-04",
+      "note": "Interdisciplinary social science meeting with economics sessions. The deadline was extended to 4 January 2027, and no submissions are accepted after that.",
+      "url": "https://sssaonline.org/annual-meeting/call-papers/"
+    },
+    {
+      "name": "Future of Inflation and Currency Risks",
+      "subtitle": "CEBRA IFM/ITM · hosted by the Central Bank of Chile",
+      "region": "Chile", "fit": "core",
+      "place": "Santiago, Chile", "dates": "May 3–4, 2027",
+      "status": "missed", "deadline": "2026-09-15",
+      "note": "Closed in September. Keynote by Oleg Itskhoki (Harvard), on inflation behaviour after large global shocks, with limited travel funding for presenters. Kept here because the Central Bank of Chile runs something in this slot most years.",
+      "url": "https://cebra.org/cfp-future-of-inflation-and-currency-risks-santiago-may-2027/"
+    }
+  ]
+}
