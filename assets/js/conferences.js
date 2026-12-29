@@ -135,7 +135,6 @@
     var open = visible.filter(function(e){
                  return e.status === "open" && days(parse(e.deadline)) >= 0;
                }).sort(function(a,c){ return sortKey(a) - sortKey(c); });
-    var core = visible.filter(function(e){ return e.fit === "expectations"; }).length;
 
     var nextV, nextSub;
     if(open.length){
@@ -151,8 +150,7 @@
 
     document.getElementById("stats").innerHTML =
       stat("Next deadline", nextV, nextSub) +
-      stat("Open now", String(open.length), "Call published, still accepting") +
-      stat("Expectations", String(core), "Venues where it is a named focus");
+      stat("Open now", String(open.length), "Call published, still accepting");
   }
 
   function render(){
