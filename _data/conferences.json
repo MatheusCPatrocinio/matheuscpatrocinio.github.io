@@ -491,6 +491,19 @@
       "expectedLabel": "~Jun",
       "note": "Run out of the Philadelphia Fed's Real-Time Data Research Center, which maintains the <span class='dl'>Survey of Professional Forecasters and the Livingston Survey</span> — the two long-running US expectations datasets — and lists \"how expectations affect monetary policy\" among its research areas. The conference scope names nowcasting, high-frequency data, surveys, expectations, macro and financial econometrics, real-time data and policy. Running since 2001. The 2026 edition met 9–10 October with a 15 June deadline, so expect the same shape.",
       "url": "https://real-time-economics.org/"
+    },
+    {
+      "name": "LuBraMacro",
+      "shortName": "LuBraMacro",
+      "subtitle": "15º Encontro Luso-Brasileiro de Macroeconomia",
+      "region": "Europe",
+      "fit": "macro",
+      "place": "Banco de Portugal, Lisbon, Portugal",
+      "dates": "Jul 5–7, 2027",
+      "status": "open",
+      "note": "A standing meeting between Brazilian and Portuguese macroeconomists, running since 2012 and alternating between the two countries. Deliberately small: <span class='dl'>eight papers, each with its own discussant</span>, plus shorter presentations to widen the range. Any area of macro, growth, monetary and international macro included. Submission is through an online form with the full paper as a PDF — <span class='dl'>there are two forms, one for Brazilian submissions and one for Portuguese</span>, each going to its own committee, so pick the right one. Selected papers announced 1 March 2027.",
+      "url": "https://sites.google.com/site/lubramacro",
+      "deadline": "2027-02-15"
     }
   ]
 }
