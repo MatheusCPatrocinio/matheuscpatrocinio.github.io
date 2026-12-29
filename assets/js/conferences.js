@@ -10,17 +10,19 @@
   var REGIONS = [
     {k:"all",    l:"All"},
     {k:"US",     l:"US"},
-    {k:"Canada", l:"Canada"},
-    {k:"Africa", l:"Africa"},
     {k:"Europe", l:"Europe"},
     {k:"Brazil", l:"Brazil"},
-    {k:"Chile",  l:"Chile"},
     {k:"LatAm",  l:"LatAm"}
   ];
+  // Which data regions a chip shows. A chip missing from this map shows only
+  // entries whose own region equals it. LatAm is a roll-up: Brazil keeps its
+  // own chip and also appears under LatAm, and Chile appears under LatAm only.
+  var REGION_ROLLUP = {
+    LatAm: ["LatAm", "Brazil", "Chile"]
+  };
   var FITS = [
     {k:"all",   l:"All"},
-    {k:"core",  l:"Expectations"},
-    {k:"focus", l:"Expectations + macro"},
+    {k:"expectations", l:"Expectations"},
     {k:"top",   l:"Top tier"}
   ];
 
@@ -31,6 +33,9 @@
       var p = JSON.parse(saved);
       if(p && p.region) state.region = p.region;
       if(p && p.fit) state.fit = p.fit;
+      // A chip that no longer exists would leave the list filtered with nothing lit.
+      if(!REGIONS.some(function(r){ return r.k === state.region; })) state.region = "all";
+      if(!FITS.some(function(f){ return f.k === state.fit; })) state.fit = "all";
     }
   }catch(e){}
 
@@ -56,10 +61,15 @@
     return e.status === "open" && days(parse(e.deadline)) < 0 ? "missed" : e.status;
   }
 
+  function inRegion(e){
+    if(state.region === "all") return true;
+    var set = REGION_ROLLUP[state.region] || [state.region];
+    return set.indexOf(e.region) !== -1;
+  }
+
   function matches(e){
-    if(state.region !== "all" && e.region !== state.region) return false;
-    if(state.fit === "core"  && e.fit !== "core") return false;
-    if(state.fit === "focus" && e.fit === "general") return false;
+    if(!inRegion(e)) return false;
+    if(state.fit === "expectations" && e.fit !== "expectations") return false;
     if(state.fit === "top"   && !e.topTier) return false;
     return true;
   }
@@ -95,7 +105,7 @@
     else if(u === "closed")     pill = '<span class="pill p-closed">Closed</span>';
     else                        pill = '<span class="pill p-open">Open</span>';
 
-    var fitMark = e.fit === "core"  ? '<span class="pill p-core">Expectations</span>'
+    var fitMark = e.fit === "expectations" ? '<span class="pill p-core">Expectations</span>'
                 : e.fit === "macro" ? '<span class="tag">Macro</span>'
                 : '<span class="tag">General</span>';
 
@@ -125,8 +135,7 @@
     var open = visible.filter(function(e){
                  return e.status === "open" && days(parse(e.deadline)) >= 0;
                }).sort(function(a,c){ return sortKey(a) - sortKey(c); });
-    var core = visible.filter(function(e){ return e.fit === "core"; }).length;
-    var top  = visible.filter(function(e){ return e.topTier; }).length;
+    var core = visible.filter(function(e){ return e.fit === "expectations"; }).length;
 
     var nextV, nextSub;
     if(open.length){
@@ -143,8 +152,7 @@
     document.getElementById("stats").innerHTML =
       stat("Next deadline", nextV, nextSub) +
       stat("Open now", String(open.length), "Call published, still accepting") +
-      stat("Expectations", String(core), "Expectations is a named focus") +
-      stat("Top tier", String(top), "Heaviest venues in the field");
+      stat("Expectations", String(core), "Venues where it is a named focus");
   }
 
   function render(){
@@ -188,26 +196,17 @@
     });
   }
 
-  function cycleLabel(){
-    if(!ENTRIES.length) return "";
-    var ds = ENTRIES.map(function(e){ return parse(keyDate(e)); }).sort(function(a,b){ return a-b; });
-    var a = ds[0], z = ds[ds.length-1];
-    return MONTHS[a.getMonth()] + " " + a.getFullYear() + " – " + MONTHS[z.getMonth()] + " " + z.getFullYear();
-  }
-
   function boot(data){
     META    = data.meta || {};
     BANDS   = data.bands || [];
     ENTRIES = data.entries || [];
 
-    document.getElementById("eyebrow").innerHTML =
-      (META.eyebrow || "") + (cycleLabel() ? " · " + cycleLabel() : "");
 
-    var verified = META.verified
-      ? "Last full review: " +
-        parse(META.verified).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}) + ". "
+    var updated = META.updated
+      ? "Last updated " +
+        parse(META.updated).toLocaleDateString("en-GB",{day:"numeric",month:"long",year:"numeric"}) + ". "
       : "";
-    document.getElementById("foot").innerHTML = verified + (META.footer || "");
+    document.getElementById("foot").innerHTML = updated + (META.footer || "");
 
     document.getElementById("controls").hidden = false;
     document.getElementById("key").hidden = false;

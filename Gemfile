@@ -10,3 +10,7 @@ group :jekyll_plugins do
 end
 
 gem 'github-pages'
+
+
+# Time zone data for local previews on Windows
+gem 'tzinfo-data', platforms: [:windows]

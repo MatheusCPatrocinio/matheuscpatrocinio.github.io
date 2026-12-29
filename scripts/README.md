@@ -11,8 +11,8 @@
 | `deadline` | `YYYY-MM-DD`. Required for `open` and `missed` |
 | `expected` | `YYYY-MM-DD`. Required for `est`. Shown as an approximation, never as a fact |
 | `expectedLabel` | Optional, e.g. `"~Feb"` or `"~Jun–Aug"`. Defaults to `~` plus the month |
-| `region` | `US`, `Canada`, `Africa`, `Europe`, `Brazil`, `Chile`, `LatAm`. Drives the filter chips |
-| `fit` | `core` (shown as "Expectations"), `macro` or `general` |
+| `region` | `US`, `Europe`, `Brazil`, `Chile`, `LatAm`. The `LatAm` chip also lists everything tagged `Brazil` or `Chile`; `Chile` has no chip of its own. The roll-up is `REGION_ROLLUP` in `assets/js/conferences.js` |
+| `fit` | `expectations`, `macro` or `general` |
 | `topTier` | Optional `true` |
 | `shortName` | Optional, used in the "next deadline" tile when the full name is long |
 | `note` | Free text. A little HTML is allowed; `<span class='dl'>…</span>` emphasises a phrase |

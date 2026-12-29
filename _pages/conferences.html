@@ -9,8 +9,8 @@ author_profile: true
 <link rel="stylesheet" href="{{ base_path }}/assets/css/conferences.css">
 
 <div class="confcal">
-  <p class="eyebrow" id="eyebrow"></p>
   <p class="standfirst">{{ site.data.conferences.meta.standfirst }}</p>
+  {% if site.data.conferences.meta.notice %}<div class="cal-notice">{{ site.data.conferences.meta.notice }}</div>{% endif %}
   <div class="stats" id="stats"></div>
 
   <div class="controls" id="controls" hidden>

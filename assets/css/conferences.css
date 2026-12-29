@@ -23,8 +23,8 @@ html[data-theme="dark"] .confcal{
 .confcal *{box-sizing:border-box}
 .confcal [hidden]{display:none!important}
 .confcal p{margin:0}
-.confcal .eyebrow{opacity:.8;font-size:.9em}
-.confcal .standfirst{margin:.4em 0 0;max-width:68ch}
+.confcal .standfirst{max-width:68ch}
+.confcal .cal-notice{margin:1.2em 0 0;padding:.9em 1.1em;max-width:72ch;border-left:3px solid var(--accent);background:rgba(127,127,127,.1);line-height:1.55}
 
 .confcal .stats{display:flex;flex-wrap:wrap;margin-top:1.4em;border-top:1px solid var(--rule);border-bottom:1px solid var(--rule)}
 .confcal .stat{flex:1 1 130px;padding:.8em 1em .8em 0}
