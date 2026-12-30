@@ -9,9 +9,9 @@ redirect_from:
 
 **Welcome to my website!**
 
-I am a PhD Student in Economics at Insper, in São Paulo, Brazil. Currently as a visiting PhD Student in The University of Texas at Austin.
+I’m a PhD student in economics at Insper in São Paulo, Brazil, and I’m currently a visiting PhD student at The University of Texas at Austin.
 
-My research interests are in Macroeconomics, Expectation Formation, Fiscal and Monetary Interactions.
+My research interests include macroeconomics, expectation formation, and the interaction between fiscal and monetary policy.
 
 <p>&nbsp;</p> 
 Thanks for visiting my page!
